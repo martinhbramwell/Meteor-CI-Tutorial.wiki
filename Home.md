@@ -1,13 +1,31 @@
-```
-export PACKAGES=~/projects/packages
-export PACKAGE_DIRS=${PACKAGES}/somebodyelse:${PACKAGES}/yourself
-mkdir -p ${PACKAGES}/yourself
-mkdir -p ${PACKAGES}/somebodyelse
-export HAS_PACKAGE_DIRS=$(grep PACKAGE_DIRS ~/.profile | grep -c ${PACKAGES} ~/.profile)
-[[ ${HAS_PACKAGE_DIRS} -lt 1 ]] && echo -e "\n#\nexport PACKAGE_DIRS=${PACKAGE_DIRS}" >> ~/.profile
+/**
+ * @fileOverview The unit tests for "yourpackage".
+ * @author Your Self <yourself.yourorg@gmail.com>
+ * @version v0.0.1
+ * @license MIT
+ */
 
-export ALREADY_INSTALLED=$(meteor list | grep -c "yourself:yourpackage")
-[[ ${ALREADY_INSTALLED} -gt 0 ]] && echo Skip
- 
+/**
+ * Tinytest unit tests
+ * @namespace Tinytest
+ */
 
-```
+/** 
+ * Simply verifies that true is equal to true
+ * @name sanityCheckEQ
+ * @function
+ * @memberof Tinytest
+ */
+Tinytest.add('Check Equality', function sanityCheckEQ(test) {
+  test.equal(true, true);
+});
+
+/** 
+ * Simply verifies that true is NOT equal to false
+ * @name sanityCheckNEQ
+ * @function
+ * @memberof Tinytest
+ */
+Tinytest.add('Check inequality', function sanityCheckNEQ(test) {
+  test.notEqual(true, false);
+});

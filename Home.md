@@ -1,6 +1,5 @@
-export PROJECT_NAME="yourproject"
-export PKG_NAME="yourpackage"
-export GITHUB_ORGANIZATION_NAME="YourOrg"
-export YOUR_NAME="yourself"
-export FULL_NAME="yourself-yourorg"
-export YOUR_EMAIL="yourself.yourorg@gmail.com"
+/**
+ * [sanityCheckNEQ description]
+ * @param  {[type]} test) {             test.notEqual(true, false);} [description]
+ * @return {[type]}       [description]
+ */

@@ -1,6 +1,11 @@
 http://i.imgur.com/VX85WIE.png
-
 http://imgur.com/delete/npq48RQUWcx4A55
+
+http://i.imgur.com/jY7A8kc.png
+http://imgur.com/delete/v3Bvzto9S8a5vBJ
+
+http://i.imgur.com/LY7yErF.png
+http://imgur.com/delete/vT1QbDEi93leOVU
 
 /**
  * Simply verifies that true equals true

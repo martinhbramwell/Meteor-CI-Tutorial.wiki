@@ -1,3 +1,5 @@
+if [[ $(unzip -l .tmp_docs.zip | grep -c index.html) -gt 0 ]]; then echo "Good"; fi;
+
 http://i.imgur.com/VX85WIE.png
 http://imgur.com/delete/npq48RQUWcx4A55
 

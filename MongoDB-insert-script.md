@@ -1,3 +1,4 @@
+```
 export MONGO_SERVER="ds039684.mongolab.com"
 export MONGO_PORT=39684
 export MONGO_DB="ci4m"
@@ -18,3 +19,4 @@ EOF
 
 testMongoScript ${MONGO_URL} ${INS01}
 
+```

@@ -21,3 +21,5 @@
 <meta name="msapplication-TileImage" content="assets/icons/mstile-144x144.png?v=1.0">
 <meta name="msapplication-config" content="assets/icons/browserconfig.xml?v=1.0">
 <meta name="theme-color" content="#3f6060">
+
+Extract this package in <web site>/assets/icons/. If your site is http://mysite.com, you should be able to access a file named http://mysite.com/assets/icons/favicon.ico. 

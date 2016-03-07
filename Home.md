@@ -1,7 +1,7 @@
-# Getting Started with Meteor Continuous Deployment
-## Presentation Notes
-## Ottawa, Canada
-### 2016/03/07 19:00
+## Getting Started with Meteor Continuous Deployment
+### Presentation Notes
+### Ottawa, Canada
+#### 2016/03/07 19:00
 
 Tutorial Main Page - [http://martinhbramwell.github.io/Meteor-CI-Tutorial/](http://martinhbramwell.github.io/Meteor-CI-Tutorial/)
 
